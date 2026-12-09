@@ -90,6 +90,17 @@
     - fallback-mnt-nix@repology
   licenses:
     - MPL-2.0
+- repo: nix_stable_26_11
+  srcname: weave-gitops
+  visiblename: weave-gitops
+  version: 0.38.0
+  origversion: null
+  status: newest
+  summary: Weave Gitops CLI
+  maintainers:
+    - fallback-mnt-nix@repology
+  licenses:
+    - MPL-2.0
 - repo: nix_unstable
   srcname: weave-gitops
   visiblename: weave-gitops
