@@ -30,9 +30,9 @@ x install weave-gitops
 
 评分最低的几项:
 
-- **Code-Review** (2/10) — Found 2/7 approved changesets -- score normalized to 2
 - **Maintained** (0/10) — 0 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 0
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+- **Code-Review** (2/10) — Found 2/7 approved changesets -- score normalized to 2
 
 ## 源代码
 
@@ -57,21 +57,12 @@ x install weave-gitops
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-13 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-13 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-15 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-17 | 1 | 5 | 32 | 1 | 1 | 6 |
-| last720d | 2024-12-22 | 3 | 753 | 61 | 8 | 10 | 858 |
-
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/weave-gitops) 上共有 **11** 个发行版报告此项目。**9** 个 ✅ 已是最新上游版本，**1** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Nix unstable | `0.38.0` | ✅ latest |
-| openSUSE Tumbleweed | `0.38.0` | ✅ latest |
+| 30d | 2026-11-13 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-14 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-14 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-16 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-18 | 1 | 4 | 32 | 0 | 1 | 6 |
+| last720d | 2024-12-23 | 3 | 753 | 61 | 8 | 10 | 858 |
 
 ## 改进这些数据
 
@@ -82,4 +73,4 @@ weave-gitops 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/inst
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261212.yml` · 2026-12-12T14:59:08Z._
+_数据快照: `data/card/261213.yml` · 2026-12-13T13:47:46Z._
