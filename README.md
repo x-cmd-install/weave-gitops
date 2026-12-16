@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-16 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-16 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-18 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-20 | 1 | 4 | 32 | 0 | 1 | 6 |
-| last720d | 2024-12-25 | 3 | 740 | 61 | 8 | 10 | 854 |
+| 30d | 2026-11-16 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-17 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-17 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-19 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-21 | 1 | 4 | 32 | 0 | 1 | 6 |
+| last720d | 2024-12-26 | 3 | 739 | 61 | 8 | 10 | 845 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for weave-gitops lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T19:35:20Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T14:16:32Z._
