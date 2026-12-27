@@ -26,12 +26,12 @@ Total: **174,451** lines of code across **946** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **4.9 / 10**
+Overall score: **4.6 / 10**
 
 Lowest-scoring checks:
 
-- **Code-Review** (2/10) — Found 2/7 approved changesets -- score normalized to 2
 - **Maintained** (0/10) — 0 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 0
+- **Code-Review** (2/10) — Found 2/7 approved changesets -- score normalized to 2
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 
 ## Source
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-27 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-27 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-29 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-31 | 1 | 4 | 32 | 0 | 1 | 6 |
-| last720d | 2025-01-05 | 3 | 619 | 61 | 8 | 10 | 699 |
+| 30d | 2026-11-27 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-28 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-28 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-30 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2026-01-01 | 1 | 4 | 32 | 0 | 1 | 6 |
+| last720d | 2025-01-06 | 3 | 612 | 61 | 8 | 9 | 687 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for weave-gitops lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261226.yml` · 2026-12-26T05:57:48Z._
+_Snapshot: `data/card/261227.yml` · 2026-12-27T05:50:02Z._
