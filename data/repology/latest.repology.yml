@@ -124,10 +124,47 @@
     - weave-gitops-fish-completion
   visiblename: weave-gitops
   version: 0.38.0
-  origversion: 0.38.0-1.11
+  origversion: 0.38.0-1.12
   status: newest
   summary: Weave Gitops CLI
   licenses:
     - MPL-2.0
   categories:
     - Unspecified
+- repo: vaur
+  srcname: weave-gitops
+  binname: weave-gitops
+  visiblename: weave-gitops
+  version: 0.38.0
+  origversion: 0.38.0-1
+  status: newest
+  summary: Weave GitOps is a simple open source developer platform for people who want cloud native applications, without needing Kubernetes expertise.
+  maintainers:
+    - nltimv@aur
+  licenses:
+    - MPL2
+- repo: vaur
+  srcname: weave-gitops-bin
+  binname: weave-gitops-bin
+  visiblename: weave-gitops-bin
+  version: 0.32.0
+  origversion: 0.32.0-1
+  status: outdated
+  summary: Weave GitOps is a simple open source developer platform for people who want cloud native applications, without needing Kubernetes expertise
+  maintainers:
+    - arllk@aur
+    - dcnick3@aur
+  licenses:
+    - MPL2
+- repo: vaur
+  srcname: weave-gitops-git
+  binname: weave-gitops-git
+  visiblename: weave-gitops-git
+  version: v0.33.0.r17.g9281d456b
+  origversion: v0.33.0.r17.g9281d456b-1
+  status: rolling
+  summary: Weave GitOps is a simple open source developer platform for people who want cloud native applications, without needing Kubernetes expertise.
+  maintainers:
+    - nltimv@aur
+  licenses:
+    - MPL2
